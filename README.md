@@ -6,13 +6,14 @@
 
 🎓 Data Science student at AGH University of Science and Technology in Kraków  
 📊 Interested in data analysis, machine learning, and data visualization  
-🧠 Currently learning: Python • R • C/C++ • Jupyter  
+🧠 Currently learning: Python • R • C/C++ • SQL
 📈 You can find my project portfolio below!
 
 ## 🔧 Technologies
 - Python, R, SQL  
 - Pandas, NumPy, scikit-learn, Matplotlib, Seaborn  
 - Jupyter Notebook
+  
   
 
 ## 🚀 Projects
