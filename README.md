@@ -1,32 +1,48 @@
-## Hi, I'm Martyna 👋
+# Cześć, jestem Martyna! 👋
 
-<!--
-**martyna-data/martyna-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-
-🎓 Data Science student at AGH University of Science and Technology in Kraków  
-📊 Interested in data analysis, machine learning, and data visualization  
-🧠 Currently learning: Python • R • C/C++ • SQL
-📈 You can find my project portfolio below!
-
-## 🔧 Technologies
-- Python, R, SQL  
-- Pandas, NumPy, scikit-learn, Matplotlib, Seaborn  
-- Jupyter Notebook
-  
-  
-
-## 🚀 Projects
-🔹 Titanic Survival Analysis – predicting passenger survival based on historical data  
-🔹 Spotify Playlist Analysis – visualizations, statistics, and listening trends  
-🔹 Matrix Inversion in C – computing the inverse of a square matrix with dynamic memory management
-🔹 [More coming soon...]
-
-
-
-## 📫 Contact
-- Email: mkrol1305@gmail.com
+### 🎓 Studentka Inżynierii i Analizy Danych na AGH w Krakowie
+Pasjonuję się przekształcaniem surowych danych w wartościowe informacje. Obecnie skupiam się na budowaniu fundamentów w Data Engineeringu oraz  analizie statystycznej.
 
 ---
 
-💡 I'm currently expanding my portfolio – new projects coming soon!
+### 🛠️ Stos Technologiczny
+
+**Języki i Bazy Danych:**
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Analiza i Wizualizacja:**
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+
+**Narzędzia i Środowisko:**
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 🚀 Wybrane Projekty
+
+📂 **[Titanic Survival Analysis](link-do-repo)** > Analiza predykcyjna szans na przeżycie pasażerów Titanica.  
+> * **Tech:** Python (Pandas, Scikit-learn), Exploratory Data Analysis (EDA).  
+> * **Kluczowy wniosek:** Implementacja klasyfikatorów i inżynieria cech (feature engineering).
+
+📂 **[Spotify Playlist Analysis](link-do-repo)** > Badanie trendów słuchalności i statystyk utworów przy użyciu API Spotify.  
+> * **Tech:** Python, Seaborn, Statystyka opisowa.  
+> * **Kluczowy wniosek:** Automatyczna segmentacja nastroju utworów na podstawie parametrów audio.
+
+
+---
+
+
+
+### 📫 Kontakt:
+- **Email:** [mkrol1305@gmail.com](mailto:mkrol1305@gmail.com)
+- **LinkedIn:** [Twój Link - warto założyć!](#)
+
+---
+*„Data is the new oil? I prefer to think of it as the new Lego – you just need to know how to build with it.”*
