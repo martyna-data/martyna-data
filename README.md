@@ -1,8 +1,6 @@
 # Cześć, jestem Martyna! 👋
 
 ### 🎓 Studentka Inżynierii i Analizy Danych na AGH w Krakowie
-Pasjonuję się przekształcaniem surowych danych w wartościowe informacje. Obecnie skupiam się na budowaniu fundamentów w Data Engineeringu oraz  analizie statystycznej.
-
 ---
 
 ### 🛠️ Stos Technologiczny
@@ -27,22 +25,15 @@ Pasjonuję się przekształcaniem surowych danych w wartościowe informacje. Obe
 
 ### 🚀 Wybrane Projekty
 
-📂 **[Titanic Survival Analysis](link-do-repo)** > Analiza predykcyjna szans na przeżycie pasażerów Titanica.  
-> * **Tech:** Python (Pandas, Scikit-learn), Exploratory Data Analysis (EDA).  
-> * **Kluczowy wniosek:** Implementacja klasyfikatorów i inżynieria cech (feature engineering).
 
-📂 **[Spotify Playlist Analysis](link-do-repo)** > Badanie trendów słuchalności i statystyk utworów przy użyciu API Spotify.  
-> * **Tech:** Python, Seaborn, Statystyka opisowa.  
-> * **Kluczowy wniosek:** Automatyczna segmentacja nastroju utworów na podstawie parametrów audio.
-
-
+Baza projektów zostanie wkrótce zaktualizowana
 ---
 
 
 
 ### 📫 Kontakt:
 - **Email:** [mkrol1305@gmail.com](mailto:mkrol1305@gmail.com)
-- **LinkedIn:** [Twój Link - warto założyć!](#)
+- **LinkedIn:** [www.linkedin.com/in/martyna-król-721a96437](#)
 
 ---
 *„Data is the new oil? I prefer to think of it as the new Lego – you just need to know how to build with it.”*
